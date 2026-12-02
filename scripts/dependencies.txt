@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.15.0+cu132
+transformers
+peft
+accelerate
+safetensors
+matplotlib

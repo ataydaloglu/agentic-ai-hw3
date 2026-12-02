@@ -1,0 +1,347 @@
+[
+  {
+    "id": "train_01",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "How many credits is the course Machine Learning?",
+    "answer": "4",
+    "field": "credits",
+    "records": [
+      "C02"
+    ]
+  },
+  {
+    "id": "train_02",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "Which department does the instructor of Operating Systems belong to?",
+    "answer": "Biology",
+    "field": "department",
+    "records": [
+      "C10",
+      "F05"
+    ]
+  },
+  {
+    "id": "train_03",
+    "difficulty": "easy",
+    "kind": "faculty",
+    "question": "Which department does Leila Okafor belong to?",
+    "answer": "Physics",
+    "field": "department",
+    "records": [
+      "F10"
+    ]
+  },
+  {
+    "id": "train_04",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "What is the office of the instructor of Control Systems?",
+    "answer": "C-224",
+    "field": "office",
+    "records": [
+      "C06",
+      "F08"
+    ]
+  },
+  {
+    "id": "train_05",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "Who is the instructor of Machine Learning?",
+    "answer": "Sofia Pemberton",
+    "field": "name",
+    "records": [
+      "C02",
+      "F09"
+    ]
+  },
+  {
+    "id": "train_06",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "Which department does the instructor of Probability Theory belong to?",
+    "answer": "Electrical Engineering",
+    "field": "department",
+    "records": [
+      "C01",
+      "F07"
+    ]
+  },
+  {
+    "id": "train_07",
+    "difficulty": "easy",
+    "kind": "project",
+    "question": "In which year did the project Smart Campus Energy start?",
+    "answer": "2022",
+    "field": "start_year",
+    "records": [
+      "P05"
+    ]
+  },
+  {
+    "id": "train_08",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "Who is the instructor of Database Systems?",
+    "answer": "Elena Haddad",
+    "field": "name",
+    "records": [
+      "C04",
+      "F04"
+    ]
+  },
+  {
+    "id": "train_09",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "In which room is the course Probability Theory taught?",
+    "answer": "A-127",
+    "field": "room",
+    "records": [
+      "C01"
+    ]
+  },
+  {
+    "id": "train_10",
+    "difficulty": "hard",
+    "kind": "project_to_faculty",
+    "question": "Which department does the leader of the project Coral Reef Recovery belong to?",
+    "answer": "Electrical Engineering",
+    "field": "department",
+    "records": [
+      "P04",
+      "F09"
+    ]
+  },
+  {
+    "id": "train_11",
+    "difficulty": "hard",
+    "kind": "project_to_faculty",
+    "question": "What is the academic title of the leader of the project Autonomous Drone Fleet?",
+    "answer": "Professor",
+    "field": "title",
+    "records": [
+      "P01",
+      "F03"
+    ]
+  },
+  {
+    "id": "train_12",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "In which room is the course Operating Systems taught?",
+    "answer": "A-123",
+    "field": "room",
+    "records": [
+      "C10"
+    ]
+  },
+  {
+    "id": "train_13",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "Who is the instructor of Control Systems?",
+    "answer": "Daniel Marsh",
+    "field": "name",
+    "records": [
+      "C06",
+      "F08"
+    ]
+  },
+  {
+    "id": "train_14",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "What is the academic title of the instructor of Linear Algebra?",
+    "answer": "Lecturer",
+    "field": "title",
+    "records": [
+      "C07",
+      "F01"
+    ]
+  },
+  {
+    "id": "train_15",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "In which room is the course Database Systems taught?",
+    "answer": "A-139",
+    "field": "room",
+    "records": [
+      "C04"
+    ]
+  },
+  {
+    "id": "train_16",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "How many credits is the course Circuit Analysis?",
+    "answer": "5",
+    "field": "credits",
+    "records": [
+      "C05"
+    ]
+  },
+  {
+    "id": "train_17",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "How many credits is the course Cell Biology?",
+    "answer": "2",
+    "field": "credits",
+    "records": [
+      "C08"
+    ]
+  },
+  {
+    "id": "train_18",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "What is the academic title of the instructor of Control Systems?",
+    "answer": "Associate Professor",
+    "field": "title",
+    "records": [
+      "C06",
+      "F08"
+    ]
+  },
+  {
+    "id": "train_19",
+    "difficulty": "hard",
+    "kind": "project_to_faculty",
+    "question": "What is the office of the leader of the project Coral Reef Recovery?",
+    "answer": "D-232",
+    "field": "office",
+    "records": [
+      "P04",
+      "F09"
+    ]
+  },
+  {
+    "id": "train_20",
+    "difficulty": "easy",
+    "kind": "project",
+    "question": "What is the budget of the project Secure Cloud Storage?",
+    "answer": "180000",
+    "field": "budget",
+    "records": [
+      "P03"
+    ]
+  },
+  {
+    "id": "train_21",
+    "difficulty": "easy",
+    "kind": "faculty",
+    "question": "What is the academic title of Julian Bennett?",
+    "answer": "Lecturer",
+    "field": "title",
+    "records": [
+      "F05"
+    ]
+  },
+  {
+    "id": "train_22",
+    "difficulty": "easy",
+    "kind": "faculty",
+    "question": "What is the office of Elena Haddad?",
+    "answer": "C-212",
+    "field": "office",
+    "records": [
+      "F04"
+    ]
+  },
+  {
+    "id": "train_23",
+    "difficulty": "hard",
+    "kind": "project_to_faculty",
+    "question": "Who leads the project Secure Cloud Storage?",
+    "answer": "Adrian Varga",
+    "field": "name",
+    "records": [
+      "P03",
+      "F06"
+    ]
+  },
+  {
+    "id": "train_24",
+    "difficulty": "easy",
+    "kind": "faculty",
+    "question": "What is the academic title of Leila Okafor?",
+    "answer": "Professor",
+    "field": "title",
+    "records": [
+      "F10"
+    ]
+  },
+  {
+    "id": "train_25",
+    "difficulty": "hard",
+    "kind": "project_to_faculty",
+    "question": "What is the academic title of the leader of the project Coral Reef Recovery?",
+    "answer": "Professor",
+    "field": "title",
+    "records": [
+      "P04",
+      "F09"
+    ]
+  },
+  {
+    "id": "train_26",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "What is the office of the instructor of Probability Theory?",
+    "answer": "C-204",
+    "field": "office",
+    "records": [
+      "C01",
+      "F07"
+    ]
+  },
+  {
+    "id": "train_27",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "How many credits is the course Operating Systems?",
+    "answer": "3",
+    "field": "credits",
+    "records": [
+      "C10"
+    ]
+  },
+  {
+    "id": "train_28",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "In which room is the course Number Theory taught?",
+    "answer": "A-110",
+    "field": "room",
+    "records": [
+      "C09"
+    ]
+  },
+  {
+    "id": "train_29",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "What is the office of the instructor of Operating Systems?",
+    "answer": "B-219",
+    "field": "office",
+    "records": [
+      "C10",
+      "F05"
+    ]
+  },
+  {
+    "id": "train_30",
+    "difficulty": "easy",
+    "kind": "project",
+    "question": "What is the budget of the project Dark Matter Survey?",
+    "answer": "115000",
+    "field": "budget",
+    "records": [
+      "P02"
+    ]
+  }
+]

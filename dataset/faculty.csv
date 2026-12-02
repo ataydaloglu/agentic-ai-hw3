@@ -1,0 +1,11 @@
+id,name,department,title,office,email
+F01,Clara Castell,Computer Science,Lecturer,C-229,clara.castell@uni.example
+F02,Marcus Diallo,Biology,Lecturer,B-214,marcus.diallo@uni.example
+F03,Hugo Whitfield,Mathematics,Professor,B-217,hugo.whitfield@uni.example
+F04,Elena Haddad,Computer Science,Lecturer,C-212,elena.haddad@uni.example
+F05,Julian Bennett,Biology,Lecturer,B-219,julian.bennett@uni.example
+F06,Adrian Varga,Mathematics,Assistant Professor,C-205,adrian.varga@uni.example
+F07,Oscar Fontaine,Electrical Engineering,Lecturer,C-204,oscar.fontaine@uni.example
+F08,Daniel Marsh,Physics,Associate Professor,C-224,daniel.marsh@uni.example
+F09,Sofia Pemberton,Electrical Engineering,Professor,D-232,sofia.pemberton@uni.example
+F10,Leila Okafor,Physics,Professor,D-221,leila.okafor@uni.example

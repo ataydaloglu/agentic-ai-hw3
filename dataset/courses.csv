@@ -1,0 +1,11 @@
+id,title,instructor_id,credits,semester,room
+C01,Probability Theory,F07,4,Fall,A-127
+C02,Machine Learning,F09,4,Fall,A-106
+C03,Molecular Genetics,F02,4,Fall,A-120
+C04,Database Systems,F04,3,Spring,A-139
+C05,Circuit Analysis,F10,5,Fall,A-114
+C06,Control Systems,F08,4,Fall,A-109
+C07,Linear Algebra,F01,5,Fall,A-125
+C08,Cell Biology,F06,2,Spring,A-113
+C09,Number Theory,F03,4,Fall,A-110
+C10,Operating Systems,F05,3,Spring,A-123

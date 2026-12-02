@@ -1,0 +1,232 @@
+[
+  {
+    "id": "test_01",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "How many credits is the course Probability Theory?",
+    "answer": "4",
+    "field": "credits",
+    "records": [
+      "C01"
+    ]
+  },
+  {
+    "id": "test_02",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "What is the academic title of the instructor of Probability Theory?",
+    "answer": "Lecturer",
+    "field": "title",
+    "records": [
+      "C01",
+      "F07"
+    ]
+  },
+  {
+    "id": "test_03",
+    "difficulty": "easy",
+    "kind": "faculty",
+    "question": "Which department does Clara Castell belong to?",
+    "answer": "Computer Science",
+    "field": "department",
+    "records": [
+      "F01"
+    ]
+  },
+  {
+    "id": "test_04",
+    "difficulty": "easy",
+    "kind": "faculty",
+    "question": "What is the academic title of Elena Haddad?",
+    "answer": "Lecturer",
+    "field": "title",
+    "records": [
+      "F04"
+    ]
+  },
+  {
+    "id": "test_05",
+    "difficulty": "easy",
+    "kind": "project",
+    "question": "What is the budget of the project Coral Reef Recovery?",
+    "answer": "115000",
+    "field": "budget",
+    "records": [
+      "P04"
+    ]
+  },
+  {
+    "id": "test_06",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "In which room is the course Cell Biology taught?",
+    "answer": "A-113",
+    "field": "room",
+    "records": [
+      "C08"
+    ]
+  },
+  {
+    "id": "test_07",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "Who is the instructor of Operating Systems?",
+    "answer": "Julian Bennett",
+    "field": "name",
+    "records": [
+      "C10",
+      "F05"
+    ]
+  },
+  {
+    "id": "test_08",
+    "difficulty": "hard",
+    "kind": "project_to_faculty",
+    "question": "Who leads the project Autonomous Drone Fleet?",
+    "answer": "Hugo Whitfield",
+    "field": "name",
+    "records": [
+      "P01",
+      "F03"
+    ]
+  },
+  {
+    "id": "test_09",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "Who is the instructor of Probability Theory?",
+    "answer": "Oscar Fontaine",
+    "field": "name",
+    "records": [
+      "C01",
+      "F07"
+    ]
+  },
+  {
+    "id": "test_10",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "In which room is the course Molecular Genetics taught?",
+    "answer": "A-120",
+    "field": "room",
+    "records": [
+      "C03"
+    ]
+  },
+  {
+    "id": "test_11",
+    "difficulty": "easy",
+    "kind": "project",
+    "question": "In which year did the project Autonomous Drone Fleet start?",
+    "answer": "2020",
+    "field": "start_year",
+    "records": [
+      "P01"
+    ]
+  },
+  {
+    "id": "test_12",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "Which department does the instructor of Database Systems belong to?",
+    "answer": "Computer Science",
+    "field": "department",
+    "records": [
+      "C04",
+      "F04"
+    ]
+  },
+  {
+    "id": "test_13",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "What is the office of the instructor of Number Theory?",
+    "answer": "B-217",
+    "field": "office",
+    "records": [
+      "C09",
+      "F03"
+    ]
+  },
+  {
+    "id": "test_14",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "What is the academic title of the instructor of Cell Biology?",
+    "answer": "Assistant Professor",
+    "field": "title",
+    "records": [
+      "C08",
+      "F06"
+    ]
+  },
+  {
+    "id": "test_15",
+    "difficulty": "hard",
+    "kind": "project_to_faculty",
+    "question": "What is the office of the leader of the project Dark Matter Survey?",
+    "answer": "B-214",
+    "field": "office",
+    "records": [
+      "P02",
+      "F02"
+    ]
+  },
+  {
+    "id": "test_16",
+    "difficulty": "easy",
+    "kind": "faculty",
+    "question": "What is the office of Leila Okafor?",
+    "answer": "D-221",
+    "field": "office",
+    "records": [
+      "F10"
+    ]
+  },
+  {
+    "id": "test_17",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "How many credits is the course Control Systems?",
+    "answer": "4",
+    "field": "credits",
+    "records": [
+      "C06"
+    ]
+  },
+  {
+    "id": "test_18",
+    "difficulty": "hard",
+    "kind": "project_to_faculty",
+    "question": "What is the academic title of the leader of the project Dark Matter Survey?",
+    "answer": "Lecturer",
+    "field": "title",
+    "records": [
+      "P02",
+      "F02"
+    ]
+  },
+  {
+    "id": "test_19",
+    "difficulty": "easy",
+    "kind": "course",
+    "question": "In which room is the course Control Systems taught?",
+    "answer": "A-109",
+    "field": "room",
+    "records": [
+      "C06"
+    ]
+  },
+  {
+    "id": "test_20",
+    "difficulty": "hard",
+    "kind": "course_to_faculty",
+    "question": "What is the office of the instructor of Cell Biology?",
+    "answer": "C-205",
+    "field": "office",
+    "records": [
+      "C08",
+      "F06"
+    ]
+  }
+]

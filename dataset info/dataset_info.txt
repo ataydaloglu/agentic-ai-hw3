@@ -1,0 +1,9 @@
+SEARCH: <name of a person, course or project>
+READ: <record ID>
+ANSWER: <value>
+
+SEARCH gives record IDs. READ gives all fields of one record. instructor_id and lead_id are IDs that you can READ.
+Fields of each record type:
+Faculty: id, name, department, title (academic title), office, email
+Course: id, title (course name), instructor_id, credits, semester, room
+Project: id, title (project name), lead_id, topic, budget, start_year

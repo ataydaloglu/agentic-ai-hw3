@@ -1,0 +1,6 @@
+id,title,lead_id,topic,budget,start_year
+P01,Autonomous Drone Fleet,F03,Robotics,240000,2020
+P02,Dark Matter Survey,F02,Cosmology,115000,2019
+P03,Secure Cloud Storage,F06,Cybersecurity,180000,2022
+P04,Coral Reef Recovery,F09,Marine Ecology,115000,2021
+P05,Smart Campus Energy,F07,Energy Optimization,225000,2022
