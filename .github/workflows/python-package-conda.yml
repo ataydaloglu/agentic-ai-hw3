@@ -1,22 +1,25 @@
 
-name: Lightweight Dependency Check
+name: Full Dependency Compatibility
 
-on: [push, pull_request]
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
 
 jobs:
-  dependency-check:
+  build:
     runs-on: ubuntu-latest
 
     strategy:
       fail-fast: false
       matrix:
-        python-version: ['3.14', '3.15']
+        python-version: ["3.13", "3.14", "3.15"]
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Set up Python ${{ matrix.python-version }}
         uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
@@ -24,11 +27,20 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r scripts/dependencies_lightweight.txt
+          pip install -r scripts/dependencies.txt
 
       - name: Check dependency conflicts
         run: pip check
 
       - name: Test imports
         run: |
-          python -c "import peft, accelerate, safetensors, matplotlib"
+          python -c "import torch"
+          python -c "import transformers"
+          python -c "import peft"
+          python -c "import accelerate"
+          python -c "import safetensors"
+          python -c "import matplotlib"
+
+      - name: Check PyTorch and CUDA build
+        run: |
+          python -c "import torch; print('PyTorch:', torch.__version__); print('CUDA build:', torch.version.cuda)"
