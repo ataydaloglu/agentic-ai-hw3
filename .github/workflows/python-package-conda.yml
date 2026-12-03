@@ -3,9 +3,9 @@ name: Full Dependency Compatibility
 
 on:
   push:
-    branches: ["main"]
+    branches: ["dependencies_test"]
   pull_request:
-    branches: ["main"]
+    branches: ["dependencies_test"]
 
 jobs:
   build:
