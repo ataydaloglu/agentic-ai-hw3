@@ -1,1 +1,4 @@
-
+peft
+accelerate
+safetensor
+matplotlib
