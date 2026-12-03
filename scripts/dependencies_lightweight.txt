@@ -1,4 +1,4 @@
 peft
 accelerate
-safetensor
+safetensors
 matplotlib
