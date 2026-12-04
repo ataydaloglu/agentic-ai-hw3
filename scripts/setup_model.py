@@ -6,7 +6,7 @@
 #   os.environ["USE_HUB_KERNELS"] = "0"
 
 import torch
-from peft import LoraConfig, get_peft_model
+from peft import LoraConfig, PeftModel, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 MODEL_NAME = "Qwen/Qwen2.5-0.5B-Instruct"
@@ -21,7 +21,8 @@ LORA_CONFIG = LoraConfig(
 )
 
 
-def load_model():
+def load_model(adapter=None):
+    """Load Qwen. With an adapter folder, put the trained LoRA weights on top (not merged)."""
     if torch.cuda.is_available():
         device, dtype = "cuda", torch.bfloat16  # smaller numbers, to fit in 4 GB
     else:
@@ -30,6 +31,9 @@ def load_model():
     print(f"Loading {MODEL_NAME} on {device}...")
     tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
     model = AutoModelForCausalLM.from_pretrained(MODEL_NAME, dtype=dtype).to(device)
+    if adapter:
+        print(f"Loading the adapter from {adapter}...")
+        model = PeftModel.from_pretrained(model, adapter)
     model.eval()
     print("Model is ready.")
     return model, tokenizer

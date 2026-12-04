@@ -45,6 +45,9 @@ PyTorch is a download of about 2 GB. The model (about 1 GB) is downloaded on the
 # Draw the training curves
 .\.venv\Scripts\python.exe evaluation\plot_training.py
 
+# Select a model (without training / with the trained adapter) and ask your own questions
+.\.venv\Scripts\python.exe scripts\ask_agent.py
+
 # Chat with the model, without tools
 .\.venv\Scripts\python.exe scripts\run_model.py
 ```
@@ -175,6 +178,7 @@ All interactions are saved in `evaluation/after training results/`.
 | `scripts/agent.py` | System prompt and the interaction loop |
 | `scripts/reward.py` | Answer check and reward |
 | `scripts/try_agent.py` | Shows interactions on training questions |
+| `scripts/ask_agent.py` | Interactive: select a model, then ask the agent questions |
 | `scripts/evaluate.py` | Evaluation on the test questions, with or without an adapter |
 | `scripts/sampling_check.py` | Sampled success rate on the training questions, before training |
 | `scripts/reinforce.py` | Log-probability of the model's tokens and the moving-average baseline |

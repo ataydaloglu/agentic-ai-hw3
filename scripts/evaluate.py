@@ -124,10 +124,7 @@ def save_results(results, name, adapter=None):
 
 if __name__ == "__main__":
     adapter_path = sys.argv[1] if len(sys.argv) > 1 else None
-    model, tokenizer = load_model()
-    if adapter_path:
-        model = PeftModel.from_pretrained(model, adapter_path)  # not merged
-        model.eval()
+    model, tokenizer = load_model(adapter_path)
     generate = make_generator(model, tokenizer, sample=False)
     results = list(run_questions(generate, tokenizer, load_questions("test")))
     name = "after_training" if isinstance(model, PeftModel) else "before_training"
