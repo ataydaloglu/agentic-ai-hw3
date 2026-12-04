@@ -37,7 +37,9 @@ def group_by_prompt(paths):
     for path in paths:
         report = json.loads(path.read_text(encoding="utf-8"))
         prompt = "\n".join(report["settings"]["system_prompt"])
-        groups.setdefault(prompt, []).append((path.name, report["summary"]))
+        adapter = report["settings"].get("adapter")
+        label = path.name + (f" ({adapter['path']}, {adapter['sha256']})" if adapter else "")
+        groups.setdefault(prompt, []).append((label, report["summary"]))
     return groups
 
 

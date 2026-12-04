@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "updates": 100,
+  "episodes_per_update": 4,
+  "learning_rate": 2e-05,
+  "max_grad_norm": 1.0,
+  "baseline_decay": 0.9,
+  "seed": 0,
+  "decoding": "sampling, temperature 1.0, no top-k / top-p",
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.0,
+    "target_modules": [
+      "k_proj",
+      "o_proj",
+      "q_proj",
+      "v_proj"
+    ]
+  }
+}
