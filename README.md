@@ -7,8 +7,8 @@ The model is `Qwen/Qwen2.5-0.5B-Instruct`.
 |---|---|
 | 1. Environment, tools and questions | Done |
 | 2. Evaluation before training | Done |
-| 3. Reinforcement learning (REINFORCE + LoRA) | Not started |
-| 4. Comparison and explanation | Not started |
+| 3. Reinforcement learning (REINFORCE + LoRA) | Done |
+| 4. Comparison and explanation | Done |
 
 ## Setup
 
@@ -32,6 +32,18 @@ PyTorch is a download of about 2 GB. The model (about 1 GB) is downloaded on the
 
 # Evaluate on the 20 test questions and save the results
 .\.venv\Scripts\python.exe scripts\evaluate.py
+
+# Before training: how often does sampling solve the training questions?
+.\.venv\Scripts\python.exe scripts\sampling_check.py 8
+
+# Train the LoRA adapter with REINFORCE (100 updates, about 9 minutes)
+.\.venv\Scripts\python.exe scripts\train.py
+
+# Evaluate the trained adapter on the same test questions
+.\.venv\Scripts\python.exe scripts\evaluate.py training\adapter
+
+# Draw the training curves
+.\.venv\Scripts\python.exe evaluation\plot_training.py
 
 # Chat with the model, without tools
 .\.venv\Scripts\python.exe scripts\run_model.py
@@ -101,6 +113,54 @@ numbers are ignored.
 
 All interactions are saved in `evaluation/before training results/`.
 
+## Training
+
+REINFORCE with a moving-average reward baseline, on the 30 training questions.
+Only the LoRA weights are trained; the model itself is frozen.
+
+1. Sample 4 interactions without gradients (`sample=True`, temperature 1.0).
+2. For each: reward `R`, advantage `A = R - b`, then `b <- 0.9 b + 0.1 R`
+   (`b` starts at the first reward).
+3. Recompute the log-probabilities of the same tokens with gradients. The loss
+   `-A * sum(log p) / 4` uses only the tokens the model wrote; the system prompt,
+   the question and the tool results are excluded.
+4. One optimizer step. Repeat 100 times (400 interactions).
+
+| Setting | Value |
+|---|---|
+| LoRA | r 16, alpha 32, dropout 0, on q/k/v/o projections (2.16M parameters, 0.44%) |
+| Optimizer | AdamW, learning rate 2e-5, gradient clipping 1.0 |
+| Seed | 0 |
+
+LoRA dropout is 0 and the LoRA weights are kept in float32, so that the recomputed
+probabilities match the sampled ones. Training takes about 9 minutes on the RTX 3050.
+The logs, every interaction, the settings and the final adapter are in `training/`.
+
+![Training curves](training/training_curves.png)
+
+## Results after training
+
+Same 20 test questions, same greedy decoding. The adapter is loaded on top of the
+model, not merged.
+
+| Measure | Before | After |
+|---|---|---|
+| Answer accuracy | 45.0% | 50.0% |
+| Average tool calls | 2.45 | 2.00 |
+| Invalid tool requests | 4.1% | 0.0% |
+| Accuracy on easy questions | 90.0% | 100.0% |
+| Accuracy on hard questions | 0.0% | 0.0% |
+| Average reward | 0.328 | 0.400 |
+
+The trained model uses `SEARCH`, `READ`, `ANSWER` on every question. This is right for
+easy questions. On hard questions it answers from the course record without reading the
+instructor's record. Before training, 4 of the 10 wrong answers on hard questions were
+the right instructor's ID (for example `F05`), one step short. After training, 9 of them
+are other fields of the course or project (for example `3`, the course's credits). Hard questions were solved in only 2 of 400 training
+interactions, so the reward strengthened the one-record pattern.
+
+All interactions are saved in `evaluation/after training results/`.
+
 ## Files
 
 | Path | Content |
@@ -115,5 +175,11 @@ All interactions are saved in `evaluation/before training results/`.
 | `scripts/agent.py` | System prompt and the interaction loop |
 | `scripts/reward.py` | Answer check and reward |
 | `scripts/try_agent.py` | Shows interactions on training questions |
-| `scripts/evaluate.py` | Evaluation on the test questions |
+| `scripts/evaluate.py` | Evaluation on the test questions, with or without an adapter |
+| `scripts/sampling_check.py` | Sampled success rate on the training questions, before training |
+| `scripts/reinforce.py` | Log-probability of the model's tokens and the moving-average baseline |
+| `scripts/train.py` | REINFORCE training of the LoRA adapter |
 | `evaluation/show_results.py` | Builds a readable table from the saved results |
+| `evaluation/plot_training.py` | Draws the training curves |
+| `evaluation/sampling_check.json` | Interactions of the sampling check |
+| `training/` | Training log, every interaction, settings, curves and the final adapter |
