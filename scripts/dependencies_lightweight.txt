@@ -1,4 +1,0 @@
-peft
-accelerate
-safetensors
-matplotlib
